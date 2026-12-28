@@ -6,6 +6,6 @@ First-year Informatics Engineering student at ISEP, in Porto.
 - Two web development internships, in Porto and Barcelona
 - Looking for a part-time job, preferably remote
 
-**Tech:** JavaScript, Java, PHP, C++, SQL, Dart, Flutter, WordPress
+**Tech:** JavaScript, Java, PHP, C++, SQL, Dart, Flutter, WordPress, Figma
 
 [LinkedIn](https://www.linkedin.com/in/ana-teixeira-1a9128459)
