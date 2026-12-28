@@ -8,4 +8,4 @@ First-year Informatics Engineering student at ISEP, in Porto.
 
 **Tech:** JavaScript, Java, PHP, C++, SQL, Dart, Flutter, WordPress, Figma
 
-[LinkedIn](https://www.linkedin.com/in/ana-teixeira-1a9128459)
+[LinkedIn](https://www.linkedin.com/in/ana-teixeira644)
